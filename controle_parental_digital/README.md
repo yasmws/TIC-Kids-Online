@@ -13,6 +13,14 @@ Abra pelo botão ou pelo QR Code e use *Ambiente de execução → Executar tudo
 
 <img src="qrcode_colab.png" alt="QR Code para abrir o notebook no Google Colab" width="220">
 
+### Versão 2: mesma análise, gráficos da apresentação
+
+[`projeto_tic_kids_mediacao_parental_v2.ipynb`](projeto_tic_kids_mediacao_parental_v2.ipynb) mantém o texto do notebook original, reúne a configuração numa seção inicial, refaz os gráficos em Plotly no visual dos slides e acrescenta as seções 4.5 a 4.9 (score revisado, teste da desativação dos filtros, *stepwise*, curvas ROC e validação cruzada com floresta aleatória).
+
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yasmws/TIC-Kids-Online/blob/analysis/yasmin/controle_parental_digital/projeto_tic_kids_mediacao_parental_v2.ipynb)
+
+<img src="qrcode_colab_v2.png" alt="QR Code para abrir a versão 2 do notebook no Google Colab" width="220">
+
 ## Sumário executivo
 
 Este projeto investiga se filtros, bloqueadores, monitoramento de aplicativos e outras ferramentas de controle técnico realmente protegem crianças e adolescentes contra riscos digitais e sofrimento emocional.
