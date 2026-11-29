@@ -5,6 +5,14 @@
 > **Notebook principal:** [`projeto_tic_kids_mediacao_parental.ipynb`](projeto_tic_kids_mediacao_parental.ipynb)  
 > **Base processada:** [`tic_kids/tic_kids_processada.csv`](tic_kids/tic_kids_processada.csv)
 
+## Executar no Google Colab
+
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yasmws/TIC-Kids-Online/blob/analysis/yasmin/controle_parental_digital/projeto_tic_kids_mediacao_parental.ipynb)
+
+Abra pelo botão ou pelo QR Code e use *Ambiente de execução → Executar tudo*. A primeira célula de código busca os microdados direto do GitHub, sem download manual.
+
+<img src="qrcode_colab.png" alt="QR Code para abrir o notebook no Google Colab" width="220">
+
 ## Sumário executivo
 
 Este projeto investiga se filtros, bloqueadores, monitoramento de aplicativos e outras ferramentas de controle técnico realmente protegem crianças e adolescentes contra riscos digitais e sofrimento emocional.
